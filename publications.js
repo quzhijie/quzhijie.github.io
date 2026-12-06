@@ -1954,5 +1954,28 @@ window.PUBLICATIONS = [
     "role": "coauthor",
     "observables": [],
     "status": "preprint"
+  },
+  {
+    "id": "ZhangY2026CX",
+    "title": "Charge Exchange Illuminates Turbulent Cold-Hot Interfaces",
+    "authors": [
+      "Yizhan Zhang",
+      "Suoqing Ji",
+      "Guiyun Liang",
+      "Shuinai Zhang",
+      "Zhijie Qu"
+    ],
+    "year": 2026,
+    "month": "nov",
+    "journal": "arXiv e-prints",
+    "volume": "",
+    "pages": "arXiv:2611.26684",
+    "url": "https://doi.org/10.48550/arXiv.2611.26684",
+    "tags": [
+      "flows"
+    ],
+    "role": "top5",
+    "observables": [],
+    "status": "preprint"
   }
 ];
