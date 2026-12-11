@@ -1977,5 +1977,75 @@ window.PUBLICATIONS = [
     "role": "top5",
     "observables": [],
     "status": "preprint"
+  },
+  {
+    "id": "MishraN2026CUBS11",
+    "title": "The Cosmic Ultraviolet Baryon Survey (CUBS) XI: Enriched multi-phase gas beyond the virial radius of a log M_star/M_⊙ ≈ 8.4 dwarf galaxy at z=0.57",
+    "authors": [
+      "Nishant Mishra",
+      "Sean D. Johnson",
+      "Gwen C. Rudie",
+      "Hsiao-Wen Chen",
+      "Zhijie Qu",
+      "Claude-Andre Faucher-Giguere",
+      "Sebastiano Cantalupo",
+      "Jonathan Stern",
+      "Alexander Beckett",
+      "Mandy C. Chen",
+      "David DePalma",
+      "Sayak Dutta",
+      "Suyash Kumar",
+      "Zhuoqi Will Liu",
+      "Fakhri S. Zahedy"
+    ],
+    "year": 2026,
+    "month": "dec",
+    "journal": "arXiv e-prints",
+    "volume": "",
+    "pages": "arXiv:2612.15675",
+    "url": "https://doi.org/10.48550/arXiv.2612.15675",
+    "tags": [
+      "census",
+      "flows"
+    ],
+    "role": "top5",
+    "observables": [
+      "UV"
+    ],
+    "status": "preprint"
+  },
+  {
+    "id": "LiF2026FAST",
+    "title": "Deep FAST H I Observations of Low-Column-Density Gas across the Disk-Circumgalactic Medium Transition of NGC 3198",
+    "authors": [
+      "Fujia Li",
+      "Enci Wang",
+      "Jing Wang",
+      "Zhijie Qu",
+      "Xu Kong",
+      "Yu Rong",
+      "Hong-Xin Zhang",
+      "Di Li",
+      "Jie Wang",
+      "Chao-Wei Tsai",
+      "Chen Xu",
+      "Cheqiu Lyu",
+      "Xuchen Lin",
+      "Dong Yang"
+    ],
+    "year": 2026,
+    "month": "dec",
+    "journal": "arXiv e-prints",
+    "volume": "",
+    "pages": "arXiv:2612.11043",
+    "url": "https://doi.org/10.48550/arXiv.2612.11043",
+    "tags": [
+      "census"
+    ],
+    "role": "top5",
+    "observables": [
+      "H I"
+    ],
+    "status": "preprint"
   }
 ];
