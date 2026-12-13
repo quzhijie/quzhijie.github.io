@@ -91,3 +91,5 @@ html:lang(en) .lang-zh,html:lang(zh-CN) .lang-en{display:none}
 .inspector.scrolls #panel-content{overflow-y:auto;scrollbar-width:thin}
 .project-callout a{color:var(--accent);white-space:nowrap}
 .inspector.compact .project-callout{padding:10px 12px;line-height:1.65;margin:14px 0}
+.card p.card-history{flex:0;font-size:11px;color:#7f98ac;margin:-4px 0 12px}.card-history a{color:#9cb1c3;text-decoration:underline;text-underline-offset:2px}.card-history a:hover{color:var(--accent)}a.card-link{align-self:flex-start}a.card-link:hover{text-decoration:underline}
+.cards.courses .card:hover{transform:none;border-color:var(--line)}
