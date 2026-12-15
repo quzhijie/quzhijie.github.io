@@ -15,7 +15,6 @@ function c(k){return C[lang][k];}
 function name(a){return a.startsWith('*')?`<span class="student" title="${esc(c('studentTip'))}">${esc(a.slice(1))}</span>`:esc(a).replace(/Zhijie Qu/g,'<strong>Zhijie Qu</strong>');}
 // Research text is trusted local markup; [label](paper-id) becomes a link to that CV entry.
 function cite(s){return s.replace(/\[([^\]]+)\]\(([^)]+)\)/g,(m,label,id)=>byId[id]?`<a class="cite" href="${esc(byId[id].url)}" target="_blank" rel="noopener" title="${esc(byId[id].title)}">${label}</a>`:label);}
-function month(m){return ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m);}
 
 // Small line illustrations for highlight cards (schematic, not data).
 const ART={
@@ -33,7 +32,7 @@ function art(k){return `<svg class="card-art" viewBox="0 0 240 120" aria-hidden=
 
 // A reversed range is read the other way round rather than showing nothing.
 const inYears=y=>{const lo=yFrom!==null&&yTo!==null?Math.min(yFrom,yTo):yFrom,hi=yFrom!==null&&yTo!==null?Math.max(yFrom,yTo):yTo;return (lo===null||y>=lo)&&(hi===null||y<=hi);};
-function papersFor(){return P.filter(p=>(!node||node.papers.includes(p.id))&&(field==='all'||p.tags.includes(field))&&(observable==='all'||p.observables.includes(observable))&&(role==='all'||(role==='student'?p.authors[0].startsWith('*'):p.role===role))&&inYears(p.year)&&(!search||[p.title,p.authors.join(' '),p.year,p.journal].join(' ').toLowerCase().includes(search.toLowerCase()))).sort((a,b)=>b.year-a.year||month(b.month)-month(a.month));}
+function papersFor(){return P.filter(p=>(!node||node.papers.includes(p.id))&&(field==='all'||p.tags.includes(field))&&(observable==='all'||p.observables.includes(observable))&&(role==='all'||(role==='student'?p.authors[0].startsWith('*'):p.role===role))&&inYears(p.year)&&(!search||[p.title,p.authors.join(' '),p.year,p.journal].join(' ').toLowerCase().includes(search.toLowerCase())));}
 function item(p){
  const status=['accepted','submitted'].includes(p.status) ? c(p.status) : '';
  return `<article class="publication-item"><div class="publication-year">${p.year}</div><div><a class="publication-title" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)} ↗</a><div class="publication-authors">${p.authors.length<=7?p.authors.map(name).join(', '):p.authors.slice(0,3).map(name).join(', ')+(p.authors.slice(0,3).some(a=>a.includes('Zhijie Qu'))?'':', …, '+p.authors.filter((a,k)=>k>=3&&(a.startsWith('*')||a==='Zhijie Qu')).map(name).join(', '))+', et al.'}</div><div class="publication-meta">${p.journal?`<span>${esc(p.journal)}${p.volume?' '+esc(p.volume):''}${p.pages?', '+esc(p.pages):''}</span>`:''}${status?`<span>${esc(status)}</span>`:''}${p.observables.map(o=>`<span>${esc(o)}</span>`).join('')}</div>${p.authors.length>7?`<details class="publication-full-authors"><summary>${c('fullAuthors')} (${p.authors.length})</summary>${p.authors.map(name).join(', ')}</details>`:''}</div></article>`;}
