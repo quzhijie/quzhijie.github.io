@@ -2073,39 +2073,5 @@ window.PUBLICATIONS = [
     "role": "coauthor",
     "observables": [],
     "status": "published"
-  },
-  {
-    "id": "KumarS2026CUBS12",
-    "title": "The Cosmic Ultraviolet Baryon Survey (CUBS) XII: Multi-element Chemistry in the Circumgalactic Medium at z=0.4–0.7",
-    "authors": [
-      "Suyash Kumar",
-      "Hsiao-Wen Chen",
-      "Gwen C. Rudie",
-      "Sean D. Johnson",
-      "Zhijie Qu",
-      "Alexander Beckett",
-      "Erin T. Boettcher",
-      "Sebastiano Cantalupo",
-      "Mandy C. Chen",
-      "David DePalma",
-      "Claude-Andre Faucher-Giguere",
-      "Marc Rafelski",
-      "Joop Schaye",
-      "Fakhri S. Zahedy"
-    ],
-    "year": 2026,
-    "month": "dec",
-    "journal": "",
-    "volume": "",
-    "pages": "",
-    "url": "",
-    "tags": [
-      "census"
-    ],
-    "role": "top5",
-    "observables": [
-      "UV"
-    ],
-    "status": "submitted"
   }
 ];
