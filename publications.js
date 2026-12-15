@@ -1909,11 +1909,11 @@ window.PUBLICATIONS = [
       "Fakhri S. Zahedy"
     ],
     "year": 2026,
-    "month": "oct",
-    "journal": "arXiv e-prints",
-    "volume": "",
-    "pages": "arXiv:2610.36088",
-    "url": "https://doi.org/10.48550/arXiv.2610.36088",
+    "month": "dec",
+    "journal": "ApJ",
+    "volume": "1013",
+    "pages": "79",
+    "url": "https://doi.org/10.3847/1538-4357/aeb6ec",
     "tags": [
       "census",
       "flows"
@@ -1922,7 +1922,7 @@ window.PUBLICATIONS = [
     "observables": [
       "UV"
     ],
-    "status": "preprint"
+    "status": "published"
   },
   {
     "id": "ChenZ2026",
@@ -2000,7 +2000,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2026,
     "month": "dec",
-    "journal": "arXiv e-prints",
+    "journal": "ApJ",
     "volume": "",
     "pages": "arXiv:2612.15675",
     "url": "https://doi.org/10.48550/arXiv.2612.15675",
@@ -2012,7 +2012,7 @@ window.PUBLICATIONS = [
     "observables": [
       "UV"
     ],
-    "status": "preprint"
+    "status": "accepted"
   },
   {
     "id": "LiF2026FAST",
@@ -2035,7 +2035,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2026,
     "month": "dec",
-    "journal": "arXiv e-prints",
+    "journal": "Science China Physics, Mechanics & Astronomy",
     "volume": "",
     "pages": "arXiv:2612.11043",
     "url": "https://doi.org/10.48550/arXiv.2612.11043",
@@ -2046,6 +2046,66 @@ window.PUBLICATIONS = [
     "observables": [
       "H I"
     ],
-    "status": "preprint"
+    "status": "accepted"
+  },
+  {
+    "id": "LiC2026Feedback",
+    "title": "Resolving the thermal component of stellar feedback with the “anchor-and-refine” scheme in galactic simulations",
+    "authors": [
+      "Chengzhe Li",
+      "Hui Li",
+      "Wei Cui",
+      "Federico Marinacci",
+      "Laura V. Sales",
+      "Mark Vogelsberger",
+      "Paul Torrey",
+      "Zhijie Qu"
+    ],
+    "year": 2026,
+    "month": "dec",
+    "journal": "A&A",
+    "volume": "716",
+    "pages": "A46",
+    "url": "https://doi.org/10.1051/0004-6361/202660231",
+    "tags": [
+      "flows"
+    ],
+    "role": "coauthor",
+    "observables": [],
+    "status": "published"
+  },
+  {
+    "id": "KumarS2026CUBS12",
+    "title": "The Cosmic Ultraviolet Baryon Survey (CUBS) XII: Multi-element Chemistry in the Circumgalactic Medium at z=0.4–0.7",
+    "authors": [
+      "Suyash Kumar",
+      "Hsiao-Wen Chen",
+      "Gwen C. Rudie",
+      "Sean D. Johnson",
+      "Zhijie Qu",
+      "Alexander Beckett",
+      "Erin T. Boettcher",
+      "Sebastiano Cantalupo",
+      "Mandy C. Chen",
+      "David DePalma",
+      "Claude-Andre Faucher-Giguere",
+      "Marc Rafelski",
+      "Joop Schaye",
+      "Fakhri S. Zahedy"
+    ],
+    "year": 2026,
+    "month": "dec",
+    "journal": "",
+    "volume": "",
+    "pages": "",
+    "url": "",
+    "tags": [
+      "census"
+    ],
+    "role": "top5",
+    "observables": [
+      "UV"
+    ],
+    "status": "submitted"
   }
 ];
